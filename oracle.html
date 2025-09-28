@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Міфос Атлас — Оракул</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="assets/js/main.js"></script>
+  </head>
+  <body class="page" data-page="oracle">
+    <header>
+      <div class="container">
+        <nav data-nav>
+          <a class="brand" href="index.html">
+            <img src="assets/svg/logo.svg" alt="Логотип «Міфос Атлас»" />
+            Міфос Атлас
+          </a>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+            aria-label="Перемикач меню"
+            data-nav-toggle
+          >
+            <span class="nav-toggle-icon" aria-hidden="true"></span>
+          </button>
+          <div class="nav-links" id="primary-navigation" data-nav-panel>
+            <a href="index.html" data-page="home" aria-label="Головна">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 10.5L12 3L21 10.5V20H15V14.5H9V20H3V10.5Z"
+                  stroke="#f9b646"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Головна
+            </a>
+            <a href="pantheon.html" data-page="pantheon" aria-label="Пантеон">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 10H20"
+                  stroke="#f9b646"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M6 10V20"
+                  stroke="#f3f4f9"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M18 10V20"
+                  stroke="#f3f4f9"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M2 20H22"
+                  stroke="#f3f4f9"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M12 4L2 10H22L12 4Z"
+                  stroke="#f9b646"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Пантеон
+            </a>
+            <a href="myths.html" data-page="myths" aria-label="Міфи">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 5H20V19L12 15L4 19V5Z"
+                  stroke="#f9b646"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 9L15 9"
+                  stroke="#f3f4f9"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+              Міфи
+            </a>
+            <a href="oracle.html" data-page="oracle" aria-label="Оракул">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="12"
+                  cy="9"
+                  r="6.2"
+                  stroke="#f9b646"
+                  stroke-width="1.6"
+                />
+                <path
+                  d="M5 21C6.95556 18.6222 9.28889 17 12 17C14.7111 17 17.0444 18.6222 19 21"
+                  stroke="#f3f4f9"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+              Оракул
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="container">
+        <section class="hero">
+          <div>
+            <p class="badge">Дельфійський портал</p>
+            <h1 data-parallax="0.2">Звернися до Оракула</h1>
+            <p>
+              У стародавній Греції оракули були місцями, де люди шукали поради
+              богів. Найвідомішим був Дельфійський оракул, де жриця Піфія
+              виголошувала пророцтва. Сюди зверталися царі та мандрівники, щоб
+              дізнатися про майбутнє.
+            </p>
+          </div>
+          <div class="mythic-frames" data-glare="20">
+            <div class="glyph"></div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-heading">Божественний діалог</h2>
+          <div class="oracle-panel" data-glare="6">
+            <form>
+              <label class="badge" for="oracle-question">Пошепки до Мойр</label>
+              <textarea
+                id="oracle-question"
+                placeholder="Сформулюй питання для Оракула..."
+                data-oracle-input
+              ></textarea>
+              <button class="button primary" data-oracle-trigger>
+                Відкрити пророцтво
+              </button>
+            </form>
+            <div class="oracle-output" data-oracle-output>
+              <span class="badge">Оракул</span>
+              <p>Постав питання Мойрам; лише допитливість розсуває туман.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-heading">Ритуальні нотатки</h2>
+          <div class="columns">
+            <div class="panel" data-glare="5">
+              <h3>Ладан</h3>
+              <p>
+                Під час обрядів греки використовували пахощі ладану та лавра.
+                Вони вважалися жертвою богам і допомагали створити зв’язок із
+                божественним.
+              </p>
+            </div>
+            <div class="panel" data-glare="7">
+              <h3>Співи</h3>
+              <p>
+                Жриці й жерці виголошували молитви та гімни на честь богів.
+                Їхній спів супроводжувався музикою і надавав ритуалам
+                урочистості.
+              </p>
+            </div>
+            <div class="panel" data-glare="6">
+              <h3>Тлумачення</h3>
+              <p>
+                Оракули давали відповіді у вигляді символів і загадкових слів.
+                Жерці пояснювали їх, поєднуючи віру, традиції та власний досвід.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <div class="container">
+        <p>&copy; Міфос Атлас. Оракул слухає поза часом.</p>
+      </div>
+    </footer>
+  </body>
+</html>
